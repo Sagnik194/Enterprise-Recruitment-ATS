@@ -2,7 +2,6 @@
 
 A role-based recruitment management web application built with **FastAPI, SQLAlchemy, MySQL and server-rendered Jinja2 templates**. The system supports the recruitment workflow from job publishing and candidate applications through application review, shortlisting and interview management.
 
-**Live application:** https://enterprise-recruitment-ats.onrender.com  
 **Source code:** https://github.com/Sagnik194/Enterprise-Recruitment-ATS
 
 > This README describes the implementation currently present in the repository. It distinguishes the main application-application workflow from the separate Phase 7 profile/resume workflow and does not present proposed Phase 8 hardening integrations as completed features.
